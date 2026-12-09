@@ -23,3 +23,12 @@ Software engineer from Bandung, Indonesia. I turn manual, paper-based work into 
 ## Contact
 
 [farhanraditya.com](https://farhanraditya.com) · [LinkedIn](https://www.linkedin.com/in/farhan-raditya-aji) · [Email](mailto:raditya0814@gmail.com)
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sibobbbbbb&show_icons=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" height="165" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sibobbbbbb&layout=compact&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" height="165" alt="Top languages" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/sibobbbbbb/sibobbbbbb/output/snake.svg" alt="Snake animation" />
+</div>
