@@ -27,8 +27,8 @@ Software engineer from Bandung, Indonesia. I turn manual, paper-based work into 
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sibobbbbbb&show_icons=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" height="165" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sibobbbbbb&layout=compact&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sibobbbbbb&theme=github_dark" height="165" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sibobbbbbb&theme=github_dark&exclude=lua,jupyter%20notebook,shaderlab" height="165" alt="Top languages" />
   <br/>
   <img src="https://raw.githubusercontent.com/sibobbbbbb/sibobbbbbb/output/snake.svg" alt="Snake animation" />
 </div>
