@@ -1,4 +1,4 @@
-# Hi, I'm Farhan 👋
+# Hi, I'm Farhan Raditya Aji 👋
 
 Software engineer from Bandung, Indonesia. I turn manual, paper-based work into connected systems, and I build AI apps whose answers you can check.
 
